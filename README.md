@@ -1,73 +1,82 @@
-# Welcome to your Lovable project
+<div align="center">
 
-## Project info
+# 🎬 Filmy2 — Modern Movie & Entertainment Discovery Web App
 
-**URL**: https://lovable.dev/projects/1169db3a-30f3-49bc-bd0b-9cda42ae0ebe
+A responsive, modern web application for browsing movies, exploring trending entertainment, and discovering media details with a clean, component-driven UI.
 
-## How can I edit this code?
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-There are several ways of editing your application.
+</div>
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/1169db3a-30f3-49bc-bd0b-9cda42ae0ebe) and start prompting.
+## ✨ Key Features
 
-Changes made via Lovable will be committed automatically to this repo.
+- **Fast, Modern Frontend:** Built with **Vite** and **React + TypeScript** for instant hot-module replacement and type-safe component architecture.
+- **Accessible UI Components:** Powered by **shadcn/ui** and **Tailwind CSS** for responsive layouts, crisp typography, and consistent visual hierarchy across desktop and mobile devices.
+- **Modular Project Structure:** Clean separation of reusable UI primitives, pages, and assets under `src/` and `public/`.
 
-**Use your preferred IDE**
+---
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+## 🛠️ Tech Stack
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+| Layer | Technology |
+| :--- | :--- |
+| **Framework** | React 18 + TypeScript |
+| **Build Tool** | Vite |
+| **Styling** | Tailwind CSS + PostCSS |
+| **UI Component Library** | shadcn/ui |
+| **Code Quality** | ESLint + TypeScript strict configuration |
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 📁 Project Structure
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```text
+filmy2/
+├── public/              # Static assets and favicon
+├── src/                 # Application source code, components, and pages
+├── index.html           # Root HTML entry point
+├── components.json      # shadcn/ui configuration
+├── tailwind.config.ts   # Tailwind CSS theme and design tokens
+├── vite.config.ts       # Vite bundler configuration
+└── package.json         # Project dependencies and scripts
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🚀 Quick Start (Local Setup)
 
-**Use GitHub Codespaces**
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/manojdmali/filmy2.git](https://github.com/manojdmali/filmy2.git)
+   cd filmy2
+   ```
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-## What technologies are used for this project?
+3. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   Open the local URL shown in your terminal (typically `http://localhost:5173`) to preview the app.
 
-This project is built with:
+4. **Build for production**
+   ```bash
+   npm run build
+   ```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
+## 👨‍💻 Author & Maintainer
 
-Simply open [Lovable](https://lovable.dev/projects/1169db3a-30f3-49bc-bd0b-9cda42ae0ebe) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+**Manoj Devram Mali** — Technical Team Lead & Solutions Architect  
+- GitHub: [@manojdmali](https://github.com/manojdmali)
+- LinkedIn: [Connect on LinkedIn](https://www.linkedin.com/in/manoj-mali-87bb3532/)
